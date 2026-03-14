@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+    http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Constructor Injection -->
+    <bean id="studentConstructor" class="com.klu.Student">
+        <constructor-arg value="101"/>
+        <constructor-arg value="Rahul"/>
+        <constructor-arg value="B.Tech"/>
+        <constructor-arg value="3"/>
+    </bean>
+
+    <!-- Setter Injection -->
+    <bean id="studentSetter" class="com.klu.Student">
+        <property name="studentId" value="102"/>
+        <property name="name" value="Anjali"/>
+        <property name="course" value="MBA"/>
+        <property name="year" value="1"/>
+    </bean>
+
+</beans>
